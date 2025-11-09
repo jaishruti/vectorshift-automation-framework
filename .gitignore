@@ -1,0 +1,86 @@
+# =========================
+# Java & Maven
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.iml
+*.swp
+*.tmp
+*.bak
+*.pid
+hs_err_pid*
+replay_pid*
+
+# Maven specific
+.mvn/
+.settings/
+dependency-reduced-pom.xml
+
+# =========================
+# IDE / Editor Files
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS / System Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Test Reports
+# =========================
+test-output/
+surefire-reports/
+reports/
+logs/
+
+# =========================
+# Temporary files
+# =========================
+*.out
+*.log
+*.csv
+*.json
+*.xml
+
+# =========================
+# Environment / Configs
+# =========================
+# (Keep config.properties manually if needed)
+config.properties
+.env
+
+# =========================
+# Selenium / Drivers
+# =========================
+*.exe
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+msedgedriver
+msedgedriver.exe
+
+# =========================
+# Misc
+# =========================
+*.zip
+*.rar
